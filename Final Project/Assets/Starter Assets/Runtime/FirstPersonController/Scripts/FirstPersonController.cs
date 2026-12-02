@@ -112,7 +112,13 @@ namespace StarterAssets
 
 		private void Update()
 		{
-			JumpAndGravity();
+			if(Keyboard.current.escapeKey.wasPressedThisFrame)
+			{
+				Debug.Log("Escape key pressed. Quitting the application.");
+                Application.Quit();
+            }
+
+            JumpAndGravity();
 			GroundedCheck();
 			Move();
 		}
