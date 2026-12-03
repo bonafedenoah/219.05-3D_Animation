@@ -202,7 +202,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: c18edffa12cd2e0469b3990089fc8704, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 31891be802c7edc4084f266ea712ec5e, type: 2}
+      objectReference: {fileID: 2100000, guid: f213dd99a1d562e438e765e4b2373b8d, type: 2}
     - target: {fileID: 919132149155446097, guid: c18edffa12cd2e0469b3990089fc8704, type: 3}
       propertyPath: m_Name
       value: Bed
@@ -1251,7 +1251,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: c18edffa12cd2e0469b3990089fc8704, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 31891be802c7edc4084f266ea712ec5e, type: 2}
+      objectReference: {fileID: 2100000, guid: f213dd99a1d562e438e765e4b2373b8d, type: 2}
     - target: {fileID: 919132149155446097, guid: c18edffa12cd2e0469b3990089fc8704, type: 3}
       propertyPath: m_Name
       value: Bed (2)
@@ -1846,7 +1846,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 74cfc54a7269fd241bed928cf8fc3006, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: f213dd99a1d562e438e765e4b2373b8d, type: 2}
+      objectReference: {fileID: 2100000, guid: 829b80381bff47f4c8f1e9c7401b2fef, type: 2}
     - target: {fileID: 919132149155446097, guid: 74cfc54a7269fd241bed928cf8fc3006, type: 3}
       propertyPath: m_Name
       value: Prison
@@ -1944,7 +1944,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: c18edffa12cd2e0469b3990089fc8704, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 31891be802c7edc4084f266ea712ec5e, type: 2}
+      objectReference: {fileID: 2100000, guid: f213dd99a1d562e438e765e4b2373b8d, type: 2}
     - target: {fileID: 919132149155446097, guid: c18edffa12cd2e0469b3990089fc8704, type: 3}
       propertyPath: m_Name
       value: Bed (1)
